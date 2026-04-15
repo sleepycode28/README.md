@@ -5,9 +5,9 @@ This project documents my beginner journey of setting up a development environme
 
 ## Tools Installed
 - Cursor IDE
-- Claude Code extension
-- Codex extension
-- GitHub
+- Install Claude Code extension
+- Install Codex extension
+- Connect my GitHub account to Cursor IDE
 
 ## Steps Completed
 1. Installed Cursor IDE.
@@ -32,11 +32,21 @@ What worked for me was:
 
 After I successfully opened the repository, I created the `README.md` file. I first used the AI agent extensions in Cursor and prompted them for help writing a beginner-friendly README, then I manually edited and refined the content for clarity and completeness.
 
+### Difficulty Pushing Changes to GitHub
+When I tried to push my changes, Git did not recognize my GitHub username and email—even though my GitHub account was already connected—so the push didn’t go through on the first attempt.
+
+What worked for me was:
+1. Adding my GitHub username and email in Git (so Git could properly identify me for commits).
+2. Retrying the commit/push after updating my details.
+3. Confirming the push succeeded and my changes were uploaded to the GitHub repository.
+
 ## What I Learned
-- How to use Cursor IDE for project setup
-- How to clone repositories correctly
-- Better understanding of the GitHub workflow
-- The importance of самостоятель learning and problem-solving
+- How to use Cursor IDE for basic project setup
+- How to clone a repository and open it locally
+- How the basic GitHub workflow works (clone → edit → commit → push)
+- How to adapt when something doesn’t work, figure out what’s missing, and retry until it’s resolved
+- The importance of self-learning and problem-solving
 
 ## Author
-- Name: Queenie
+- **Name:** Queenie
+- **GitHub:** `sleepycode28`
